@@ -1,0 +1,12 @@
+/build/
+/repo/
+/packages/
+*.deb
+*.log
+*.o
+*.so
+*.swp
+*~
+.vscode/
+.idea/
+.DS_Store
