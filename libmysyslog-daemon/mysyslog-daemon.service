@@ -1,0 +1,16 @@
+[Unit]
+Description=MySyslog periodic event generator
+After=local-fs.target
+
+[Service]
+Type=simple
+DynamicUser=yes
+LogsDirectory=mysyslog
+ExecStart=/usr/bin/mysyslog-daemon
+ExecReload=/bin/kill -HUP $MAINPID
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=multi-user.target
